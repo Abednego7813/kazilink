@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Kazilink Kenya</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Us</a>
+      <a href="https://paystack.shop/pay/tih6eb-ho1">Register</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <section>
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+  </section>
+
+  <!-- About Section with Background -->
+  <section class="about-section fade-in">
+    <h1>About Kazilink Kenya</h1>
+    <p>At <strong>Kazilink Kenya</strong>, we believe that every talented Kenyan deserves a platform to connect with premium job opportunities locally and globally.</p>
+
+    <p>We partner with top employers and clients to offer verified listings and real-time access to short-term and long-term contracts across industries such as:</p>
+    
+    <ul>
+      <li>Remote Online Work (VA, Writing, Design, Development)</li>
+      <li>Construction & Technical Work</li>
+      <li>Teaching, Training, and Coaching</li>
+      <li>Health, Safety & Care Work</li>
+      <li>Customer Support & Call Center</li>
+    </ul>
+
+    <a href="https://paystack.shop/pay/tih6eb-ho1" class="btn-primary">Join Us Today</a>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team-section">
+  <h2>Meet Our Team</h2>
+  <div class="team-member-container">
+    <div class="team-member active">
+      <img src="download (2).jpeg" alt="John Willis">
+      <h3>John Willies</h3>
+      <p>Founder & CEO</p>
+    </div>
+    <div class="team-member">
+      <img src="images (8).jpeg" alt="Mary Katery">
+      <h3>Mary Katery</h3>
+      <p>Operations Manager</p>
+    </div>
+    <div class="team-member">
+      <img src="images (7).jpeg" alt="Daniel Thomas">
+      <h3>Daniel Thomas</h3>
+      <p>Job Review Lead</p>
+    </div>
+  </div>
+</section>
+
+
+  <footer class="footer">
+  <div class="footer-container">
+    <p>&copy; 2025 Kazilink. All rights reserved.</p>
+    <div class="social-icons">
+      <a href="https://facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://wa.me/25428036247" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+</footer>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const members = document.querySelectorAll(".team-member");
+    let current = 0;
+
+    function showMember(index) {
+      members.forEach((member, i) => {
+        member.classList.remove("active");
+      });
+      members[index].classList.add("active");
+    }
+
+    function rotateMembers() {
+      current = (current + 1) % members.length;
+      showMember(current);
+    }
+
+    // Initial display
+    showMember(current);
+    // Rotate every 5 seconds
+    setInterval(rotateMembers, 5000);
+  });
+</script>
+
+
+
+</body>
+</html>
